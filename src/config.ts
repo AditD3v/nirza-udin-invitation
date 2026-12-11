@@ -54,7 +54,7 @@ export type NavigationItem = {
 ===================================== */
 
 const mapsUrl =
-    "https://maps.app.goo.gl/oYVrSV8BYmzWkoDd7?g_st=ic";
+    "https://www.google.com/maps?q=-7.670046806335449,112.60264587402344&z=17&hl=en";
 
 const venue =
     "Kediaman Mempelai Wanita";
@@ -185,14 +185,14 @@ export const wedding = {
     music: {
         enabled: true,
 
-        src: "/assets/audio/kita-lewati-berdua.mp3",
+        src: "/assets/audio/sabda-cinta.mp3",
 
-        title: "Kita Lewati Berdua - Overnight",
+        title: "Sabda Cinta - Budi Doremi",
 
         volume: 0.7,
 
-        // 02:27 = 147 detik
-        startAt: 147,
+        // startAt: 0:44,
+        startAt: 44,
 
         loop: true,
     },
